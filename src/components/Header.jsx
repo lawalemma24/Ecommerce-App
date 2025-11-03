@@ -24,7 +24,7 @@ const Header = () => {
                                 <NavLink className="nav-link" to="/about">About</NavLink>
                             </li>
                             <li className="nav-item">
-                                <NavLink className="nav-link" to="/contact">Contact</NavLink>
+                                <NavLink className="nav-link" to="/contact">Contact US</NavLink>
                             </li>
                         </ul>
                     <NavLink className="navbar-brand mx-auto fw-bold" to="/">APPLE MART</NavLink>
